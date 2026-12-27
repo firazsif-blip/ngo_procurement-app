@@ -1,0 +1,50 @@
+{
+ "doctype": "DocType",
+ "name": "NGO Procurement Settings",
+ "module": "NGO Procurement",
+ "engine": "InnoDB",
+ "creation": "2026-12-27 00:00:00",
+ "modified": "2026-12-27 00:00:00",
+ "owner": "Administrator",
+ "fields": [
+  {
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enforce rules and approval workflow"
+  },
+  {
+   "fieldname": "enforce_budget",
+   "fieldtype": "Check",
+   "label": "Block over-budget requests",
+   "default": "1"
+  },
+  {
+   "fieldname": "thresholds",
+   "fieldtype": "Table",
+   "label": "Thresholds",
+   "options": "NGO Procurement Threshold"
+  }
+ ],
+ "field_order": [
+  "enabled",
+  "enforce_budget",
+  "thresholds"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Purchase Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  }
+ ],
+ "issingle": 1
+}

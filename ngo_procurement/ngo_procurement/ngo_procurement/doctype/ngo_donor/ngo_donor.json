@@ -1,0 +1,51 @@
+{
+ "doctype": "DocType",
+ "name": "NGO Donor",
+ "module": "NGO Procurement",
+ "engine": "InnoDB",
+ "creation": "2026-12-27 00:00:00",
+ "modified": "2026-12-27 00:00:00",
+ "owner": "Administrator",
+ "fields": [
+  {
+   "fieldname": "donor_name",
+   "fieldtype": "Data",
+   "label": "Donor Name",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1
+  }
+ ],
+ "field_order": [
+  "donor_name"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Purchase Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Purchase User",
+   "read": 1
+  },
+  {
+   "role": "Stock User",
+   "read": 1
+  },
+  {
+   "role": "Stock Manager",
+   "read": 1
+  }
+ ],
+ "autoname": "field:donor_name"
+}

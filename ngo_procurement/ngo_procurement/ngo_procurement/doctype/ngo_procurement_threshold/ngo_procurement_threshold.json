@@ -1,0 +1,40 @@
+{
+ "doctype": "DocType",
+ "name": "NGO Procurement Threshold",
+ "module": "NGO Procurement",
+ "engine": "InnoDB",
+ "creation": "2026-12-27 00:00:00",
+ "modified": "2026-12-27 00:00:00",
+ "owner": "Administrator",
+ "fields": [
+  {
+   "fieldname": "up_to_amount",
+   "fieldtype": "Currency",
+   "label": "Up To (0 = no limit)",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "procurement_method",
+   "fieldtype": "Select",
+   "label": "Method",
+   "options": "Direct Purchase\nRequest for Quotation\nCompetitive Bidding\nOpen Tender",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "approver_role",
+   "fieldtype": "Link",
+   "label": "Approver Role",
+   "options": "Role",
+   "reqd": 1,
+   "in_list_view": 1
+  }
+ ],
+ "field_order": [
+  "up_to_amount",
+  "procurement_method",
+  "approver_role"
+ ],
+ "permissions": [],
+ "istable": 1
+}

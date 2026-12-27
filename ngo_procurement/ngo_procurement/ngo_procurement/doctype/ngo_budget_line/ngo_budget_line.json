@@ -1,0 +1,90 @@
+{
+ "doctype": "DocType",
+ "name": "NGO Budget Line",
+ "module": "NGO Procurement",
+ "engine": "InnoDB",
+ "creation": "2026-12-27 00:00:00",
+ "modified": "2026-12-27 00:00:00",
+ "owner": "Administrator",
+ "fields": [
+  {
+   "fieldname": "budget_code",
+   "fieldtype": "Data",
+   "label": "Budget Code",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "donor",
+   "fieldtype": "Link",
+   "label": "Donor",
+   "options": "NGO Donor",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "allocated_amount",
+   "fieldtype": "Currency",
+   "label": "Allocated (company currency)",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "disabled",
+   "fieldtype": "Check",
+   "label": "Disabled"
+  }
+ ],
+ "field_order": [
+  "budget_code",
+  "donor",
+  "project",
+  "company",
+  "allocated_amount",
+  "disabled"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Purchase Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Purchase User",
+   "read": 1
+  },
+  {
+   "role": "Stock User",
+   "read": 1
+  },
+  {
+   "role": "Stock Manager",
+   "read": 1
+  }
+ ],
+ "autoname": "format:{project}-{budget_code}"
+}
